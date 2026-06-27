@@ -3,7 +3,47 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "Construcții Premium",
-  description: "Construim case moderne, durabile și elegante.",
+  description:
+    "Construim locuințe moderne, durabile și elegante folosind materiale premium și o echipă cu experiență.",
+
+  keywords: [
+    "case la cheie",
+    "construcții",
+    "construcții premium",
+    "renovări",
+    "fațade",
+    "acoperișuri",
+  ],
+
+  icons: {
+    icon: "/favicon.png",
+  },
+
+  openGraph: {
+    title: "Construcții Premium",
+    description:
+      "Construim locuințe moderne, durabile și elegante folosind materiale premium.",
+    url: "https://constructii-premium.ro",
+    siteName: "Construcții Premium",
+    locale: "ro_RO",
+    type: "website",
+    images: [
+      {
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "Construcții Premium",
+      },
+    ],
+  },
+
+  twitter: {
+    card: "summary_large_image",
+    title: "Construcții Premium",
+    description:
+      "Construim locuințe moderne, durabile și elegante folosind materiale premium.",
+    images: ["/og-image.png"],
+  },
 };
 
 export default function RootLayout({
