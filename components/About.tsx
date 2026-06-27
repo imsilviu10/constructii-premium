@@ -1,41 +1,80 @@
+"use client";
+
+import Image from "next/image";
+
+import FadeIn from "./animations/FadeIn";
+import Container from "./ui/Container";
+
 export default function About() {
-    return (
-      <section className="bg-white py-24">
-        <div className="mx-auto grid max-w-7xl items-center gap-16 px-10 md:grid-cols-2">
-          <div>
-            <p className="mb-4 text-lg font-semibold text-yellow-500">
+  return (
+    <section id="about" className="bg-white py-28">
+
+      <Container>
+
+        <div className="grid items-center gap-16 lg:grid-cols-2">
+
+          <FadeIn>
+
+            <Image
+              src="/images/about.jpg"
+         
+              alt="Despre noi"
+              width={700}
+              height={700}
+              className="rounded-3xl shadow-2xl object-cover"
+            />
+
+          </FadeIn>
+
+          <FadeIn delay={0.2}>
+
+            <p className="mb-4 text-yellow-500 font-semibold uppercase tracking-[4px]">
               Despre noi
             </p>
-  
-            <h2 className="mb-6 text-5xl font-bold leading-tight text-gray-900">
-              Construim cu seriozitate, precizie și atenție la fiecare detaliu.
+
+            <h2 className="text-5xl font-bold text-gray-900 leading-tight mb-8">
+              Construim locuințe
+              <br />
+              care rezistă în timp.
             </h2>
-  
-            <p className="mb-6 text-lg leading-8 text-gray-600">
-              Suntem o echipă specializată în construcții rezidențiale,
-              renovări complete și proiecte premium. Lucrăm organizat,
-              respectăm termenele și folosim materiale de calitate.
+
+            <p className="text-lg leading-9 text-gray-600 mb-8">
+              De peste 20 de ani transformăm proiectele clienților în case
+              moderne, elegante și eficiente energetic. Fiecare lucrare este
+              realizată cu atenție la detalii și materiale de cea mai bună
+              calitate.
             </p>
-  
-            <p className="mb-10 text-lg leading-8 text-gray-600">
-              De la fundație până la finisaje, fiecare etapă este atent
-              supravegheată pentru ca rezultatul final să fie sigur, durabil
-              și elegant.
-            </p>
-  
-            <button className="rounded-xl bg-yellow-500 px-8 py-4 text-lg font-semibold text-white transition hover:bg-yellow-600">
-              Află mai multe
-            </button>
-          </div>
-  
-          <div className="overflow-hidden rounded-3xl shadow-2xl">
-            <img
-              src="/images/project1.jpg"
-              alt="Echipă construcții"
-              className="h-[520px] w-full object-cover"
-            />
-          </div>
+
+            <div className="space-y-5">
+
+              <div className="flex items-center gap-4">
+                <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
+                <p>Materiale premium certificate</p>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
+                <p>Echipă cu peste 20 de ani experiență</p>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
+                <p>Garanție pentru fiecare proiect</p>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="h-3 w-3 rounded-full bg-yellow-500"></div>
+                <p>Respectarea termenelor stabilite</p>
+              </div>
+
+            </div>
+
+          </FadeIn>
+
         </div>
-      </section>
-    );
-  }
+
+      </Container>
+
+    </section>
+  );
+}
