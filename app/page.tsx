@@ -14,25 +14,15 @@ export default function Home() {
   return (
     <>
       <Navbar />
-
       <Hero />
-
       <Services />
-
       <Projects />
-
       <About />
-
       <WhyUs />
-
       <Stats />
-
       <Testimonials />
-
       <Contact />
-
       <Footer />
-
       <WhatsAppButton />
     </>
   );
